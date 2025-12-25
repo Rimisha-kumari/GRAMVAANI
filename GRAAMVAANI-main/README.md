@@ -1,0 +1,66 @@
+<p align="center">
+  <img src="Screenshot 2025-12-18 101438.png" width="900"/>
+</p>
+
+# GRAAMVAANI
+
+**GRAAMVAANI** is a digital notice board for rural communities that provides localized and centralized notices in multilingual and offline mode.
+
+---
+
+## 🏆 Hackathon
+
+This project was built for the **Oscode National Level Hackathon**.
+
+---
+
+## 🛠 Problem Statement
+
+Rural communities often lack timely access to official and local information. **GRAAMVAANI** makes information accessible to anyone, anywhere, even in offline conditions.
+
+---
+
+## ✨ Key Features
+
+- Multilingual support (Hindi, English, Tamil, Telugu)  
+- Offline mode with sync later  
+- Voice announcements using ElevenLabs  
+- AI/chatbot assistance with Botpress  
+- Centralized & localized notice distribution  
+- Easy-to-use interface for rural users  
+
+---
+
+## 💻 Tech Stack
+
+**Frontend:** React, Tailwind CSS, ReactBits, ReactI18, ElevenLabs, Botpress  
+**Backend:** Node.js, Express, Clerk, MongoDB, Twilio  
+
+---
+
+## 🌐 Supported Languages
+
+- Hindi  
+- English  
+- Tamil  
+- Telugu  
+
+---
+
+## 👥 Primary Users
+
+- Rural citizens  
+- Local officials (optional)  
+
+---
+
+## 🏅 Badges
+
+![Hackathon](https://img.shields.io/badge/Hackathon-Oscode-green)
+![Frontend](https://img.shields.io/badge/Frontend-React-blue)
+![Backend](https://img.shields.io/badge/Backend-Node.js-yellow)
+![Database](https://img.shields.io/badge/Database-MongoDB-brightgreen)
+
+---
+
+> Made with ❤️ for empowering rural communities through technology
